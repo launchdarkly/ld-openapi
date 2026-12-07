@@ -198,7 +198,7 @@ jobs:
       - uses: actions/setup-java@v1
         with:
           java-version: '11'
-      - uses: launchdarkly/gh-actions/actions/release-secrets@release-secrets-v1.1.0
+      - uses: launchdarkly/gh-actions/actions/release-secrets@release-secrets/v1.2.2
         name: Get secrets
         with:
           aws_assume_role: ${{ vars.AWS_ROLE_ARN }}
